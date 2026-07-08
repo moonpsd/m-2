@@ -1,0 +1,622 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfólio de Gabriel Nakamura, designer gráfico e video editor."
+    />
+    <title>Gabriel Nakamura | Portfólio</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="preloader" id="preloader" aria-label="Carregando site">
+      <div class="preloader__text">
+        <span>C</span><span>A</span><span>R</span><span>R</span><span>E</span
+        ><span>G</span><span>A</span><span>N</span><span>D</span><span>O</span>
+      </div>
+      <div class="preloader__bar"><i></i></div>
+    </div>
+
+    <canvas id="waves-bg" aria-hidden="true"></canvas>
+
+    <header class="navbar" id="navbar">
+      <a class="brand" href="#home" aria-label="Voltar para o início">
+        <img src="assets/nav-logo.png" alt="Logo Gabriel Nakamura" />
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span></span><span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Navegação principal">
+        <a href="#projetos">Projetos</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#clientes">Clientes</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="hero__content reveal">
+          <p class="hero__kicker split-text">DESIGNER &<br />VIDEO EDITOR</p>
+          <span class="pixel-arrow" aria-hidden="true"></span>
+
+          <img
+            class="hero__logo hero__logo-sequence"
+            id="heroLogoSequence"
+            src="assets/moon-sequence/Comp 1/moon_00000.png"
+            alt="Moon Logo"
+          />
+
+          <h1
+            class="hero__title"
+            aria-label="Transformando segundos de atenção em milhares de visualizações."
+          >
+            <span id="typedTitle"></span>
+          </h1>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#projetos">Ver projetos</a>
+            <a class="btn btn--ghost" href="#contato">Pedir orçamento</a>
+          </div>
+        </div>
+
+        <a class="scroll-cue" href="#projetos" aria-label="Rolar para projetos">
+          <span>SCROLL</span>
+          <i></i>
+        </a>
+      </section>
+
+      <section class="projects section" id="projetos">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span>////PROJETOS</span>
+            <h2>Trabalhos</h2>
+          </div>
+
+          <div class="projects-grid">
+            <article
+              class="project-card reveal"
+              data-title="Passei 100 Dias em uma Ilha Deserta"
+              data-channel="Channel name"
+              data-video="preview"
+            >
+              <div class="project-card__media">
+                <img
+                  src="assets/thumb-ilha.png"
+                  alt="Thumbnail do projeto Ilha Deserta"
+                />
+                <button class="play-btn" aria-label="Abrir preview do projeto">
+                  ▶
+                </button>
+              </div>
+              <div class="project-card__body">
+                <span>Channel name</span>
+                <h3>Passei 100 Dias em uma Ilha Deserta</h3>
+                <div class="project-card__stats">
+                  <p>
+                    <img src="./assets/like.png" width="15px" /><strong
+                      class="counter"
+                      data-target="500"
+                      data-suffix="k"
+                      >0</strong
+                    >
+                  </p>
+                  <p>
+                    <img src="./assets/view.png" width="15px" /><strong
+                      class="counter"
+                      data-target="500"
+                      data-suffix="k"
+                      >0</strong
+                    >
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="project-card reveal"
+              data-title="Comprei uma Ilha e Desafiei Meus Amigos"
+              data-channel="Creator Lab"
+              data-video="preview"
+            >
+              <div class="project-card__media">
+                <img
+                  src="assets/thumb-ilha.png"
+                  alt="Thumbnail do projeto Ilha"
+                /><button
+                  class="play-btn"
+                  aria-label="Abrir preview do projeto"
+                >
+                  ▶
+                </button>
+              </div>
+              <div class="project-card__body">
+                <span>Creator Lab</span>
+                <h3>Comprei uma Ilha e Desafiei Meus Amigos</h3>
+                <div class="project-card__stats">
+                  <p>
+                    <img src="./assets/like.png" width="15px" /><strong
+                      class="counter"
+                      data-target="720"
+                      data-suffix="k"
+                      >0</strong
+                    >
+                  </p>
+                  <p>
+                    <img src="./assets/view.png" width="15px" /><strong
+                      class="counter"
+                      data-target="1.4"
+                      data-suffix="M"
+                      >0</strong
+                    >
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="project-card reveal"
+              data-title="Sobrevivi 7 Dias Sem Internet"
+              data-channel="Viral Cuts"
+              data-video="preview"
+            >
+              <div class="project-card__media">
+                <img
+                  src="assets/thumb-ilha.png"
+                  alt="Thumbnail do projeto Sobrevivência"
+                /><button
+                  class="play-btn"
+                  aria-label="Abrir preview do projeto"
+                >
+                  ▶
+                </button>
+              </div>
+              <div class="project-card__body">
+                <span>Viral Cuts</span>
+                <h3>Sobrevivi 7 Dias Sem Internet</h3>
+                <div class="project-card__stats">
+                  <p>
+                    <img src="./assets/like.png" width="15px" /><strong
+                      class="counter"
+                      data-target="430"
+                      data-suffix="k"
+                      >0</strong
+                    >
+                  </p>
+                  <p>
+                    <img src="./assets/view.png" width="15px" /><strong
+                      class="counter"
+                      data-target="980"
+                      data-suffix="k"
+                      >0</strong
+                    >
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="project-card reveal"
+              data-title="A Fortuna de Post Malone"
+              data-channel="Music Drops"
+              data-video="preview"
+            >
+              <div class="project-card__media">
+                <img
+                  src="assets/thumb-ilha.png"
+                  alt="Thumbnail do projeto artista"
+                /><button
+                  class="play-btn"
+                  aria-label="Abrir preview do projeto"
+                >
+                  ▶
+                </button>
+              </div>
+              <div class="project-card__body">
+                <span>Music Drops</span>
+                <h3>A Fortuna de Post Malone</h3>
+                <div class="project-card__stats">
+                  <p>
+                    <img src="./assets/like.png" width="15px" /><strong
+                      class="counter"
+                      data-target="610"
+                      data-suffix="k"
+                      >0</strong
+                    >
+                  </p>
+                  <p>
+                    <img src="./assets/view.png" width="15px" /><strong
+                      class="counter"
+                      data-target="2.1"
+                      data-suffix="M"
+                      >0</strong
+                    >
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="project-card reveal"
+              data-title="Transformei uma Casa Abandonada"
+              data-channel="Reforma TV"
+              data-video="preview"
+            >
+              <div class="project-card__media">
+                <img
+                  src="assets/thumb-ilha.png"
+                  alt="Thumbnail do projeto reforma"
+                /><button
+                  class="play-btn"
+                  aria-label="Abrir preview do projeto"
+                >
+                  ▶
+                </button>
+              </div>
+              <div class="project-card__body">
+                <span>Reforma TV</span>
+                <h3>Transformei uma Casa Abandonada</h3>
+                <div class="project-card__stats">
+                  <p>
+                    <img src="./assets/like.png" width="15px" /><strong
+                      class="counter"
+                      data-target="350"
+                      data-suffix="k"
+                      >0</strong
+                    >
+                  </p>
+                  <p>
+                    <img src="./assets/view.png" width="15px" /><strong
+                      class="counter"
+                      data-target="840"
+                      data-suffix="k"
+                      >0</strong
+                    >
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="project-card reveal"
+              data-title="Unboxing do Produto Mais Caro"
+              data-channel="Tech Box"
+              data-video="preview"
+            >
+              <div class="project-card__media">
+                <img
+                  src="assets/thumb-ilha.png"
+                  alt="Thumbnail do projeto unboxing"
+                /><button
+                  class="play-btn"
+                  aria-label="Abrir preview do projeto"
+                >
+                  ▶
+                </button>
+              </div>
+              <div class="project-card__body">
+                <span>Tech Box</span>
+                <h3>Unboxing do Produto Mais Caro</h3>
+                <div class="project-card__stats">
+                  <p>
+                    <img src="./assets/like.png" width="15px" /><strong
+                      class="counter"
+                      data-target="290"
+                      data-suffix="k"
+                      >0</strong
+                    >
+                  </p>
+                  <p>
+                    <img src="./assets/view.png" width="15px" /><strong
+                      class="counter"
+                      data-target="760"
+                      data-suffix="k"
+                      >0</strong
+                    >
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="project-card reveal"
+              data-title="Passei 24h no Lugar Mais Luxuoso"
+              data-channel="Travel Club"
+              data-video="preview"
+            >
+              <div class="project-card__media">
+                <img
+                  src="assets/thumb-ilha.png"
+                  alt="Thumbnail do projeto viagem"
+                /><button
+                  class="play-btn"
+                  aria-label="Abrir preview do projeto"
+                >
+                  ▶
+                </button>
+              </div>
+              <div class="project-card__body">
+                <span>Travel Club</span>
+                <h3>Passei 24h no Lugar Mais Luxuoso</h3>
+                <div class="project-card__stats">
+                  <p>
+                    <img src="./assets/like.png" width="15px" /><strong
+                      class="counter"
+                      data-target="870"
+                      data-suffix="k"
+                      >0</strong
+                    >
+                  </p>
+                  <p>
+                    <img src="./assets/view.png" width="15px" /><strong
+                      class="counter"
+                      data-target="3.6"
+                      data-suffix="M"
+                      >0</strong
+                    >
+                  </p>
+                </div>
+              </div>
+            </article>
+
+            <article
+              class="project-card reveal"
+              data-title="Ela Mudou Tudo em 30 Dias"
+              data-channel="Glow Up"
+              data-video="preview"
+            >
+              <div class="project-card__media">
+                <img
+                  src="assets/thumb-ilha.png"
+                  alt="Thumbnail do projeto feminino"
+                /><button
+                  class="play-btn"
+                  aria-label="Abrir preview do projeto"
+                >
+                  ▶
+                </button>
+              </div>
+              <div class="project-card__body">
+                <span>Glow Up</span>
+                <h3>Ela Mudou Tudo em 30 Dias</h3>
+                <div class="project-card__stats">
+                  <p>
+                    <img src="./assets/like.png" width="15px" /><strong
+                      class="counter"
+                      data-target="530"
+                      data-suffix="k"
+                      >0</strong
+                    >
+                  </p>
+                  <p>
+                    <img src="./assets/view.png" width="15px" /><strong
+                      class="counter"
+                      data-target="1.8"
+                      data-suffix="M"
+                      >0</strong
+                    >
+                  </p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="services section" id="servicos">
+        <div class="services__shape" aria-hidden="true"></div>
+        <div class="container services__grid">
+          <div class="services__visual reveal">
+            <img
+              class="pc-img"
+              src="assets/pc.png"
+              alt="Computador retrô com interface de design"
+            />
+          </div>
+
+          <div class="services__content reveal">
+            <span class="eyebrow">////SERVIÇOS</span>
+            <h2>O que eu faço</h2>
+            <p>
+              Criação de thumbnails estratégicas que vão além de um design
+              bonito. Cada arte é pensada para prender atenção, comunicar a
+              essência do vídeo e aumentar as chances de cliques e crescimento
+              do canal.
+            </p>
+
+            <div class="service-pills" aria-label="Serviços">
+              <span>Thumbnails</span>
+              <span>Social Media</span>
+              <span>Campanhas</span>
+              <span>Visual para YouTube</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="clients section" id="clientes">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span>////MARCAS ATENDIDAS</span>
+            <h2>Clientes</h2>
+          </div>
+        </div>
+
+        <div
+          class="clients-marquee reveal"
+          aria-label="Lista de clientes em loop"
+        >
+          <div class="clients-track">
+            <div class="client-item">
+              <img src="./assets/Clientes/raul.png" /><span
+                >Raul<br />Gazolla</span
+              >
+            </div>
+            <div class="client-item">
+              <img src="./assets/Clientes/Theo.png" /><span
+                >Felipe<br />Theodoro</span
+              >
+            </div>
+            <div class="client-item">
+              <img src="./assets/Clientes/darkie.png" /><span
+                >Lil<br />Darkie</span
+              >
+            </div>
+            <div class="client-item">
+              <img src="./assets/Clientes/bilau.png" /><span
+                >Bruno<br />Helal</span
+              >
+            </div>
+            <div class="client-item">
+              <img src="./assets/Clientes/piano rcok.png" /><span
+                >Piano<br />Rock</span
+              >
+            </div>
+            <div class="client-item">
+              <img src="./assets/Clientes/lorraine.png" /><span
+                >Lorrayne<br />Oliveira</span
+              >
+            </div>
+            <div class="client-item">
+              <img src="./assets/Clientes/kaos.png" /><span
+                >Grandes<br />Eventos</span
+              >
+            </div>
+
+            <div class="client-item">
+              <img src="./assets/Clientes/raul.png" /><span
+                >Raul<br />Gazolla</span
+              >
+            </div>
+            <div class="client-item">
+              <img src="./assets/Clientes/Theo.png" /><span
+                >Felipe<br />Theodoro</span
+              >
+            </div>
+            <div class="client-item">
+              <img src="./assets/Clientes/darkie.png" /><span
+                >Lil<br />Darkie</span
+              >
+            </div>
+            <div class="client-item">
+              <img src="./assets/Clientes/bilau.png" /><span
+                >Bruno<br />Helal</span
+              >
+            </div>
+            <div class="client-item">
+              <img src="./assets/Clientes/piano rcok.png" /><span
+                >Piano<br />Rock</span
+              >
+            </div>
+            <div class="client-item">
+              <img src="./assets/Clientes/lorraine.png" /><span
+                >Lorrayne<br />Oliveira</span
+              >
+            </div>
+            <div class="client-item">
+              <img src="./assets/Clientes/kaos.png" /><span
+                >Grandes<br />Eventos</span
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section" id="sobre">
+        <div class="container about__card reveal">
+          <div class="about__avatar">
+            <img src="assets/about-avatar.png" alt="Avatar do portfólio" />
+          </div>
+          <div class="about__content">
+            <span class="eyebrow">SOBRE</span>
+            <h2>Sobre mim</h2>
+            <p>
+              Sou Gabriel Nakamura, designer gráfico e video editor. Ajudo
+              marcas, empresas e criadores a comunicarem melhor seus serviços
+              nas redes sociais com visual moderno, estratégia e acabamento
+              profissional.
+            </p>
+            <div class="socials">
+              <a href="https://www.behance.net/moonpsd_" aria-label="Behance"
+                >Bē</a
+              >
+              <a
+                href="https://www.instagram.com/moonpsd_/"
+                aria-label="Instagram"
+                >◎</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section" id="contato">
+        <div class="container contact__content reveal">
+          <span class="eyebrow">CONTATO</span>
+          <h2>Vamos criar <br />algo forte?</h2>
+          <p>
+            Entre em contato diretamente pelo WhatsApp ou <br />envie um e-mail
+            para solicitar seu orçamento.
+          </p>
+          <div class="contact__actions">
+            <a
+              class="btn btn--primary"
+              href="https://wa.me/5543998030744"
+              target="_blank"
+              rel="noreferrer"
+              >WhatsApp</a
+            >
+            <a class="btn btn--ghost" href="mailto:moondesinger324@gmail.com"
+              >E-mail</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Gabriel Nakamura</p>
+      <p>Designer & Video Editor</p>
+    </footer>
+
+    <div
+      class="modal"
+      id="projectModal"
+      aria-hidden="true"
+      role="dialog"
+      aria-label="Preview do projeto"
+    >
+      <div class="modal__overlay" data-close-modal></div>
+      <div class="modal__content">
+        <button
+          class="modal__close"
+          data-close-modal
+          aria-label="Fechar preview"
+        >
+          ×
+        </button>
+        <img src="assets/thumb-ilha.png" alt="Preview do projeto selecionado" />
+        <span id="modalChannel">Channel name</span>
+        <h3 id="modalTitle">Título do projeto</h3>
+        <p>
+          Preview rápido do projeto. Troque este bloco por um iframe do YouTube,
+          Vimeo ou link real do case quando quiser publicar.
+        </p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
